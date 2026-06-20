@@ -1,0 +1,26 @@
+{% extends "layout/base.html" %}
+
+{% block content %}
+<section class="page-header">
+  <div class="container">
+    <p class="section-kicker">About Me</p>
+    <h1>Tentang Saya</h1>
+    <p>Saya membangun portfolio ini untuk menampilkan perjalanan pendidikan, pengalaman, project, dan kemampuan saya secara terstruktur.</p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <div class="row g-4 align-items-center">
+      <div class="col-lg-5">
+        <img class="content-image" src="{{ url_for('static', filename='images/about-placeholder.svg') }}" alt="Ilustrasi tentang Ibrahim">
+      </div>
+      <div class="col-lg-7">
+        <h2>Profil Singkat</h2>
+        <p>Halo, saya Ibrahim Raflie Wijaya. Saya tertarik pada teknologi, data, dan pengembangan website. Fokus saya adalah membuat karya yang rapi, mudah dipahami, dan bisa memberikan nilai nyata.</p>
+        <p>Silakan ganti teks ini dengan biodata asli, jurusan, kampus, minat karier, dan pencapaian yang ingin kamu tampilkan.</p>
+      </div>
+    </div>
+  </div>
+</section>
+{% endblock %}

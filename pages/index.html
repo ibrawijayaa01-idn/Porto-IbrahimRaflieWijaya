@@ -1,0 +1,47 @@
+{% extends "layout/base.html" %}
+
+{% block content %}
+<section class="hero">
+  <div class="container">
+    <div class="row align-items-center g-5">
+      <div class="col-lg-7">
+        <p class="section-kicker">Portfolio Website</p>
+        <h1>Ibrahim Raflie Wijaya</h1>
+        <p class="lead">Mahasiswa dan calon data enthusiast yang tertarik pada web development, analisis data, dan pembuatan solusi digital yang berguna.</p>
+        <div class="d-flex flex-wrap gap-3">
+          <a class="btn btn-primary" href="{{ url_for('projects') }}">Lihat Projects</a>
+          <a class="btn btn-outline-primary" href="{{ url_for('contact') }}">Hubungi Saya</a>
+        </div>
+      </div>
+      <div class="col-lg-5">
+        <img class="profile-photo" src="{{ url_for('static', filename='images/profile-placeholder.svg') }}" alt="Foto profil Ibrahim Raflie Wijaya">
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <div class="row g-4">
+      <div class="col-md-4">
+        <div class="info-card">
+          <h2>Data</h2>
+          <p>Python, Pandas, SQL, visualisasi data, dan dashboard untuk membantu pengambilan keputusan.</p>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="info-card">
+          <h2>Web</h2>
+          <p>HTML, CSS, JavaScript, Bootstrap, dan Flask untuk membangun website yang bersih dan responsif.</p>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="info-card">
+          <h2>Growth</h2>
+          <p>Aktif mengikuti course, organisasi, dan project untuk terus mengembangkan kemampuan profesional.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+{% endblock %}

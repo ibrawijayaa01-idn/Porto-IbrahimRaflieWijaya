@@ -1,0 +1,87 @@
+## STRUKTUR FOLDER
+portfolio-website/
+│
+├── app.py
+├── requirements.txt
+│
+├── static/
+│   ├── css/
+│   │   ├── style.css
+│   ├── js/
+│   │   └── main.js
+│   ├── images/
+│   └── files/
+│
+├── pages/
+│   │
+│   ├── layout/
+│   │   ├── base.html
+│   │   ├── navbar.html
+│   │   └── footer.html
+│   │
+│   ├── index.html
+│   ├── about.html
+│   ├── education.html
+│   ├── experience.html
+│   ├── projects.html
+│   ├── course.html
+│   ├── skills.html
+│   ├── certifications.html
+│   ├── achievements.html
+│   ├── gallery.html
+│   ├── resume.html
+│   └── contact.html
+│
+└── README.md
+
+
+
+
+## STRUKTUR SITEMAP FINAL
+Home
+│
+├── About Me
+│
+├── Education
+│
+├── Experience
+│   ├── Internship
+│   ├── Organization
+│   └── Volunteer
+│
+├── Projects
+├── Course & Training
+├── Skills
+├── Certifications
+├── Achievements
+├── Gallery
+├── Resume
+└── Contact
+
+
+
+
+## TEKNOLOGI YANG MUNGKIN COCOK UNTUK PORTOFOLIO
+Frontend
+├── HTML5
+├── CSS3
+├── JavaScript
+└── Bootstrap 5
+Backend
+├── Python
+└── Flask
+Database
+├── SQLite
+└── MySQL (opsional)
+Deployment
+├── GitHub
+├── GitHub Pages (frontend)
+├── Render
+└── Railway
+Data Project
+├── Python
+├── Pandas
+├── NumPy
+├── Matplotlib
+├── SQL
+└── Power BI

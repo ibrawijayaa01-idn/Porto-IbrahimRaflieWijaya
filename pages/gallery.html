@@ -1,0 +1,18 @@
+{% extends "layout/base.html" %}
+
+{% block content %}
+<section class="page-header">
+  <div class="container">
+    <p class="section-kicker">Gallery</p>
+    <h1>Galeri</h1>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container gallery-grid">
+    {% for image in ["gallery-1.svg", "gallery-2.svg", "gallery-3.svg", "gallery-4.svg", "gallery-5.svg", "gallery-6.svg"] %}
+      <img src="{{ url_for('static', filename='images/' ~ image) }}" alt="Galeri portfolio">
+    {% endfor %}
+  </div>
+</section>
+{% endblock %}

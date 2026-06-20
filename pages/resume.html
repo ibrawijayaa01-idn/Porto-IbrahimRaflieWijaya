@@ -1,0 +1,21 @@
+{% extends "layout/base.html" %}
+
+{% block content %}
+<section class="page-header">
+  <div class="container">
+    <p class="section-kicker">Resume</p>
+    <h1>Resume</h1>
+    <p>Letakkan CV asli di folder <code>static/files/</code>, lalu ubah link tombol di halaman ini.</p>
+    <a class="btn btn-primary" href="{{ url_for('static', filename='files/resume-sample.txt') }}" download>Download Resume Contoh</a>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <div class="resume-box">
+      <h2>Ringkasan CV</h2>
+      <p>Tambahkan ringkasan profesional, pendidikan, pengalaman, project, skills, dan kontak utama di sini.</p>
+    </div>
+  </div>
+</section>
+{% endblock %}

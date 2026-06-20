@@ -1,0 +1,34 @@
+{% extends "layout/base.html" %}
+
+{% block content %}
+<section class="page-header">
+  <div class="container">
+    <p class="section-kicker">Contact</p>
+    <h1>Kontak</h1>
+    <p>Silakan hubungi saya melalui email, LinkedIn, GitHub, atau media sosial lain.</p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <div class="row g-4">
+      <div class="col-lg-5">
+        <div class="info-card h-100">
+          <h2>Informasi Kontak</h2>
+          <p>Email: nama@email.com</p>
+          <p>LinkedIn: linkedin.com/in/username</p>
+          <p>GitHub: github.com/username</p>
+        </div>
+      </div>
+      <div class="col-lg-7">
+        <form class="contact-form">
+          <label>Nama<input type="text" placeholder="Nama lengkap"></label>
+          <label>Email<input type="email" placeholder="alamat@email.com"></label>
+          <label>Pesan<textarea rows="5" placeholder="Tulis pesan"></textarea></label>
+          <button class="btn btn-primary" type="button">Kirim Pesan</button>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+{% endblock %}

@@ -1,0 +1,7 @@
+Resume contoh.
+
+Ganti file ini dengan CV asli, misalnya:
+- static/files/cv-ibrahim.pdf
+- static/files/resume-ibrahim.pdf
+
+Setelah itu, ubah link download di pages/resume.html.

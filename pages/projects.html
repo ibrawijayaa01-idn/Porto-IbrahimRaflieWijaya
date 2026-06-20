@@ -1,0 +1,33 @@
+{% extends "layout/base.html" %}
+
+{% block content %}
+<section class="page-header">
+  <div class="container">
+    <p class="section-kicker">Projects</p>
+    <h1>Project Pilihan</h1>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <div class="row g-4">
+      {% for image, title, desc in [
+        ("project-1.svg", "Portfolio Website", "Website personal menggunakan Flask, Bootstrap, HTML, CSS, dan JavaScript."),
+        ("project-2.svg", "Data Analysis Project", "Analisis data menggunakan Python, Pandas, NumPy, Matplotlib, dan SQL."),
+        ("project-3.svg", "Dashboard Project", "Dashboard interaktif untuk menampilkan insight bisnis atau akademik.")
+      ] %}
+      <div class="col-md-4">
+        <article class="project-card">
+          <img src="{{ url_for('static', filename='images/' ~ image) }}" alt="{{ title }}">
+          <div class="project-card-body">
+            <h2>{{ title }}</h2>
+            <p>{{ desc }}</p>
+            <a href="#" class="text-link">Detail project</a>
+          </div>
+        </article>
+      </div>
+      {% endfor %}
+    </div>
+  </div>
+</section>
+{% endblock %}
